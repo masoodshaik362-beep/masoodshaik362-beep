@@ -42,7 +42,11 @@ Financial Literacy Analysis — Assessment of financial awareness and behavior
 ### 3. [Microsoft Stock Performance & Volatility Analysis](https://github.com/masoodshaik362-beep/microsoft-stock-performance-analysis)
    * Comprehensive quantitative equity and volatility analysis of Microsoft Corporation (MSFT) covering 246 trading sessions modeled entirely in Microsoft Excel.
    * Built interactive KPI dashboards tracking 20-day/50-day moving average crossovers, daily return volatility (2.04%), liquidity surges, and peak-to-trough drawdowns (-34.91%).
-   * **Tools & Techniques:** Microsoft Excel — Dynamic Dashboards, Trend Analysis, Volatility Modeling, Moving Averages (SMA), Peak-to-Trough Drawdown Analysis, Data Auditing, Monthly Performance Aggregation
+   * **Tools & Techniques:** Microsoft Excel — Dynamic Dashboards, Trend Analysis, Volatility Modeling, Moving Averages (SMA), Peak-to-Trough Drawdown Analysis, Data Auditing, Monthly Performance Aggregation.
+### 4. Customer Satisfaction & Service Operations Analysis — United TVS Motors
+   * Quantitative Voice of the Customer (VOC) and service analytics study analyzing after-sales service quality, buying preferences, and customer experience metrics across 100+ active consumers.
+   * Identified key operational bottlenecks including a 25% turnaround delay friction rate; benchmarked core satisfaction indicators (63% CSAT proxy, 48% direct referral intent) and proposed service queue scheduling improvements.
+   * 🛠️ Tools & Techniques: MS Excel, Descriptive Statistics, VOC Framework, Survey Methodology, KPI Benchmarking, Customer Journey Mapping.
           
 ### 🌐 Connect With Me
 

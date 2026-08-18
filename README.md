@@ -39,7 +39,11 @@ Data Visualization — Charts and graphs for presenting findings
 Survey Methodology — Questionnaire design and primary data collection
 Financial Literacy Analysis — Assessment of financial awareness and behavior
 ---
-
+### 3. [Microsoft Stock Performance & Volatility Analysis](https://github.com/masoodshaik362-beep/microsoft-stock-performance-analysis)
+   * Comprehensive quantitative equity and volatility analysis of Microsoft Corporation (MSFT) covering 246 trading sessions modeled entirely in Microsoft Excel.
+   * Built interactive KPI dashboards tracking 20-day/50-day moving average crossovers, daily return volatility (2.04%), liquidity surges, and peak-to-trough drawdowns (-34.91%).
+   * **Tools & Techniques:** Microsoft Excel — Dynamic Dashboards, Trend Analysis, Volatility Modeling, Moving Averages (SMA), Peak-to-Trough Drawdown Analysis, Data Auditing, Monthly Performance Aggregation
+          
 ### 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaik-masood-59b508364)

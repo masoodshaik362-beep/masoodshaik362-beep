@@ -1,6 +1,6 @@
 # Hi, I'm Shaik Masood 👋
 
-**Financial Analyst | Corporate Finance & Business Analytics**
+** Operations & Financial Analyst | Corporate Finance & Business Analytics**
 
 MBA postgraduate specializing in Financial Management with core expertise in financial statement analysis, funds flow modeling, working capital optimization, and primary empirical market research. Proficient in transforming complex financial datasets into actionable corporate insights.
 
